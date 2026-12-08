@@ -5,7 +5,7 @@
     "url": "/resumes/adil-sukumar-general-intmtech.pdf",
     "preview": "/previews/general.webp",
     "pages": 1,
-    "sha256": "60f105354e406ccb541eb0f2e45977670e8bceb1e0e961666918ca8871499388"
+    "sha256": "73344649a5fbda31cac8f8222e2a56732c1b50f72f36260cced5ee3828888a54"
   },
   {
     "category": "software",
@@ -13,7 +13,7 @@
     "url": "/resumes/adil-sukumar-software-intmtech.pdf",
     "preview": "/previews/software.webp",
     "pages": 1,
-    "sha256": "77df3687526125e3ce9d0d800c575ad176373afc06ef57fd37dd0eaca9eb9890"
+    "sha256": "eb7929202240ad93540115afed8a429d6137ef2ecf3fa17c485b6adff570afad"
   },
   {
     "category": "hardware",
@@ -21,7 +21,7 @@
     "url": "/resumes/adil-sukumar-hardware-intmtech.pdf",
     "preview": "/previews/hardware.webp",
     "pages": 1,
-    "sha256": "b774d2830009aab1e020999ec89446819393101a39af1ca2bb9fc4420d836345"
+    "sha256": "f47a12a8d3e724cd5e73adc4df8be39e5a3b2374c8969c1c409281555e2c64d5"
   },
   {
     "category": "banking",
@@ -29,7 +29,7 @@
     "url": "/resumes/adil-sukumar-banking-intmtech.pdf",
     "preview": "/previews/banking.webp",
     "pages": 1,
-    "sha256": "219b2027d4064ed3a2db5ed85e5457b6631c050c3174430598ae53209a0cfb51"
+    "sha256": "c65e868a15f3ffcdce7b5a8b1946f60a41e286e08c56ed36eedc66a4a8b01899"
   },
   {
     "category": "bio",
@@ -37,7 +37,7 @@
     "url": "/resumes/adil-sukumar-bio-intmtech.pdf",
     "preview": "/previews/bio.webp",
     "pages": 1,
-    "sha256": "dd0e0198aea224ff3b53d0784f5111b40b74a3a758ff146bc0d67aa525411b6a"
+    "sha256": "e8303573f19b1eb5870b16188ef41c984dd328947ce69f12af783e5ef107e1eb"
   },
   {
     "category": "research",
@@ -45,7 +45,7 @@
     "url": "/resumes/adil-sukumar-research-intmtech.pdf",
     "preview": "/previews/research.webp",
     "pages": 1,
-    "sha256": "e112575c37e6c6e2c8c01e39c4fa4f542959a1758b2ea62454250261e2b1f19b"
+    "sha256": "fdbc09a0ba17c86835c538100561ba189681d31feb12aae32f7ee4a193618efd"
   },
   {
     "category": "full",
@@ -53,6 +53,6 @@
     "url": "/resumes/adil-sukumar-full-intmtech.pdf",
     "preview": "/previews/full.webp",
     "pages": 6,
-    "sha256": "aec760145af8d4d522e3b558d4b65073df40404d9ebfee5694c1f057df95ff09"
+    "sha256": "80eae88311f2ca0aa1602ea7f64ead86da26b083e66667c35d56bda4d678b7da"
   }
 ]
